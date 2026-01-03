@@ -1,0 +1,28 @@
+    
+    
+    .but{
+    background-color: rgba(12, 81, 63, 1);
+    color:rgb(255, 255, 255);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin-right: 10px;
+    margin-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.logo{
+    width: 35px;
+    height: 35px;
+}
+
+.nav-item img{
+    
+}
